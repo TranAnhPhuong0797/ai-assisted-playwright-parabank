@@ -1,0 +1,3 @@
+# One-cent observation | Node 24
+
+Run from the extracted root. Use a quiet local demo with synthetic data. Run node reconcile.mjs test offline. Then run node reconcile.mjs before CUSTOMER FROM TO with numeric IDs. Confirm account identities, histories and available amount in the UI. This script reads ledger balances only. Stop on unexpected state. For one manually authorized UI transfer of USD 0.01, submit once and run node reconcile.mjs after CUSTOMER FROM TO. On timeout only read state and escalate. Never resubmit. MATCH covers the observed deltas and entries only. No atomicity or idempotency proof. Use a fresh folder for a different run. Keep .snapshots private.

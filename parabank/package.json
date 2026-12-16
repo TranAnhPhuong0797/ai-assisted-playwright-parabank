@@ -1,0 +1,20 @@
+{
+  "name": "parabank",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "playwright test checks/",
+    "test:bank": "playwright test local.spec.ts",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "26.6.12",
+    "typescript": "7.0.2"
+  },
+  "private": true
+}
