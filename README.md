@@ -2,6 +2,8 @@
 
 This banking demo shows how a QA team can turn business decisions into testable checks and review AI-generated work. It uses a disposable local ParaBank instance and fictional data. The first check runs entirely offline.
 
+Application under test: [ParaBank](https://github.com/parasoft/parabank), developed by Parasoft and the ParaBank contributors. This independent testing project runs ParaBank separately. See the [third-party notices](THIRD_PARTY_NOTICES.md).
+
 ## Start here
 
 Use Node.js 24. From the repository root in PowerShell run
@@ -46,7 +48,7 @@ Read [project decisions](Project-Decisions.md), [root instructions](AGENTS.md) a
 2. Have a human review the expectations. Report discrepancies without changing the requirement to match the application.
 3. Keep discovery read-only. If a write has an uncertain outcome, reconcile through reads before taking further action. Never retry it blindly.
 
-Use synthetic data only. Keep credentials, browser sessions, traces, MCP captures and reconciliation snapshots local. Inspect staged files before publishing. Keep the private handoff, archived drafts, original backup checksum list and local API export outside the public repository. The application under test is the [ParaBank demo by Parasoft](https://github.com/parasoft/parabank).
+Use synthetic data only. Keep credentials, browser sessions, traces, MCP captures and reconciliation snapshots local. Inspect staged files before publishing. Keep the private handoff, archived drafts, original backup checksum list and local API export outside the public repository.
 
 ## Next milestones
 
@@ -60,4 +62,4 @@ Review OPEN-AC05 with the product owner, design rejection checks, then add autom
 
 ## License
 
-Original project materials are available under the [MIT License](LICENSE). ParaBank and third-party dependencies retain their respective licenses.
+The [MIT License](LICENSE) applies only to original project contributions. ParaBank and other third-party software retain their respective licenses.

@@ -2,6 +2,8 @@
 Playwright + TypeScript feasibility demo. Only use a disposable local bank with fictional data.
 No AI account or API key is required for execution.
 
+Application under test: [ParaBank](https://github.com/parasoft/parabank), developed by Parasoft and the ParaBank contributors. This independent testing project runs ParaBank separately. See the [third-party notices](../THIRD_PARTY_NOTICES.md).
+
 ## Windows PowerShell
 Install Node.js 24 and Docker Desktop with Linux containers. From this folder:
 
@@ -45,4 +47,4 @@ the rules before code generation. Show PB-03 and PB-04 as examples of seeded err
 Compare authoring plus review time per accepted scenario. Keep one worker until each
 test has its own accounts. No CI enforcement or live AI integration is included yet.
 
-Sources: https://github.com/parasoft/parabank and https://hub.docker.com/r/parasoft/parabank
+The [MIT License](../LICENSE) applies only to original project contributions. ParaBank and other third-party software retain their respective licenses.
